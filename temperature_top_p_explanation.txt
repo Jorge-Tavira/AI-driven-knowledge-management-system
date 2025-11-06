@@ -1,0 +1,11 @@
+Temperature and Top-P Parameters Explanation
+
+Temperature:
+•	Low (0.1-0.3): More deterministic and focused responses. The AI chooses the most likely next words, resulting in consistent, factual answers. This is ideal for Q&A applications about construction equipment specifications where accuracy is important.
+•	High (0.7-1.0): More creative and diverse responses. The AI explores less probable words, resulting in more varied and creative outputs. This is better for creative writing, brainstorming, or generating multiple ideas.
+Top-P (Nucleus Sampling):
+•	Low (0.1-0.3): Considers only the most probable words for the next token. This creates focused, predictable text that stays strictly on topic. Useful for technical documentation or factual responses.
+•	High (0.7-1.0): Considers a wider range of possible words. This creates more diverse and surprising text, but may occasionally go off-topic. Good for creative tasks or when you want varied responses.
+For this construction equipment knowledge base application, I recommend:
+•	Temperature: 0.2 (low for factual accuracy in equipment specifications)
+•	Top-P: 0.7 (balanced to allow some variety while maintaining relevance)
